@@ -1,0 +1,46 @@
+{
+  "channels": [
+    {
+      "id": "@your_channel_1",
+      "name": "Join Channel 1",
+      "invite_link": "https://t.me/your_channel_1"
+    },
+    {
+      "id": "@your_channel_2",
+      "name": "Join Channel 2",
+      "invite_link": "https://t.me/your_channel_2"
+    }
+  ],
+  "codes": [
+    {
+      "code": "SIFU-1001",
+      "points": 50,
+      "used": false,
+      "used_by": null
+    },
+    {
+      "code": "SIFU-2025",
+      "points": 100,
+      "used": false,
+      "used_by": null
+    }
+  ],
+  "users": {},
+  "tasks": [
+    {
+      "id": "task_vp_1",
+      "title": "Visit VPLink & Wait 15s",
+      "type": "vplink",
+      "url": "https://vplink.in/example-link",
+      "points": 25
+    },
+    {
+      "id": "task_ch_1",
+      "title": "Join Partner Channel",
+      "type": "channel",
+      "channel_id": "@partner_channel",
+      "url": "https://t.me/partner_channel",
+      "points": 30
+    }
+  ]
+}
